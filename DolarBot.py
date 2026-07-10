@@ -77,11 +77,10 @@ def send_xlsx(rates: str, channel_id: str, date_dict: dict[str, Any], curr_rates
         return
     
     if curr_rates is not None:
-        # Usamos citas (>) para agrupar visualmente las tasas y negritas (*) para resaltar las etiquetas
         curr_rates_msg = (
             f"\n\n> 💵 *Dólar BCV:* Bs. {round(curr_rates['dolares'][-1]['promedio'], 3)}"
             f"\n> 💶 *Euro BCV:* Bs. {round(curr_rates['euros'][-1]['promedio'], 3)}"
-            f"\n> 🪙 *USDT:* Bs. {round(curr_rates['dolares_par']['promedio'], 2)}"
+            f"\n> 🪙 *USDT:* Bs. {round(curr_rates['dolares_par']['promedio'], 3)}"
         )
     else:
         curr_rates_msg = ""
