@@ -1,6 +1,7 @@
 # Project
 rates/*
 !rates/.gitkeep
+TASAS\ DEL*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
